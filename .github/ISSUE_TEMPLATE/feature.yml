@@ -1,0 +1,19 @@
+name: 기능 제안
+description: 구현할 기능과 완료 기준을 정합니다.
+title: "[기능] "
+body:
+  - type: textarea
+    id: purpose
+    attributes:
+      label: 어떤 상황에서 필요한가요?
+      placeholder: 사용자가 예전에 쓴 일기 한 편을 날짜로 다시 찾아보고 싶습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 완료 기준
+      description: 동작을 확인할 수 있는 조건을 적어 주세요.
+      placeholder: 선택한 날짜에 기록이 있으면 해당 일기를 보여 줍니다.
+    validations:
+      required: true
